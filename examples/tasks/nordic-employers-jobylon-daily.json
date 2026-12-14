@@ -1,0 +1,17 @@
+{
+  "title": "New jobs every morning at Nordic employers (Jobylon)",
+  "description": "Monitor LKAB, PostNord, Söderberg & Partners, SF Studios and Tokmanni on Jobylon. Save it as a task with a daily schedule: the first run returns all open jobs, later runs only jobs that were not delivered before.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "jobylon", "slug": "3142", "name": "LKAB" },
+      { "ats": "jobylon", "slug": "3050", "name": "PostNord" },
+      { "ats": "jobylon", "slug": "953", "name": "Söderberg & Partners" },
+      { "ats": "jobylon", "slug": "671", "name": "SF Studios" },
+      { "ats": "jobylon", "slug": "2156", "name": "Tokmanni" }
+    ],
+    "onlyNewJobs": true,
+    "monitoringId": "nordic-jobylon-daily",
+    "descriptionFormat": "text"
+  }
+}

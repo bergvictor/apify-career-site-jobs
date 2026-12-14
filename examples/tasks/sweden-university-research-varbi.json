@@ -1,0 +1,16 @@
+{
+  "title": "PhD, postdoc and research jobs at Swedish universities (Varbi)",
+  "description": "Doctoral, postdoc and research positions from the Varbi career sites of KTH Royal Institute of Technology, Stockholm University, Uppsala University, Lund University and the Stockholm School of Economics.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "varbi", "slug": "kth" },
+      { "ats": "varbi", "slug": "su" },
+      { "ats": "varbi", "slug": "uu" },
+      { "ats": "varbi", "slug": "lu" },
+      { "ats": "varbi", "slug": "hhs" }
+    ],
+    "titleKeywords": ["postdoc", "postdoktor", "doktorand", "PhD", "doctoral", "researcher", "forskare", "research engineer", "forskningsingenjör"],
+    "descriptionFormat": "text"
+  }
+}

@@ -1,0 +1,219 @@
+{
+    "title": "Career Site Job Scraper",
+    "description": "Add job-board URLs, company career pages or ATS + board names. The Actor reads each company's postings from the ATS's public job board (JSON API, RSS/XML feed or career page) and returns one clean, normalized record per job.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Job board or careers page URLs",
+            "type": "array",
+            "description": "One URL per company. Use a job-board URL on a supported ATS (e.g. https://boards.greenhouse.io/figma, https://jobs.lever.co/spotify, https://jobs.ashbyhq.com/linear, https://apply.workable.com/acme, https://acme.teamtailor.com, https://acme.jobs.personio.de, https://acme.recruitee.com, https://careers.smartrecruiters.com/AcmeCorp, https://acme.easycruit.com) or simply the company's own careers page or website - the Actor then finds the embedded job board automatically (1-2 page loads per website). Also supported: Workday (https://acme.wd5.myworkdayjobs.com/External), BambooHR (https://acme.bamboohr.com), Breezy HR (https://acme.breezy.hr), Pinpoint (https://acme.pinpointhq.com), Rippling (https://ats.rippling.com/acme), JazzHR (https://acme.applytojob.com), Gem (https://jobs.gem.com/acme) and the Nordic ATS Varbi (https://kth.varbi.com), Jobylon (https://emp.jobylon.com/companies/3142-lkab, a Jobylon job link, or the company's careers page) and ReachMee (the company's careers page, or https://web103.reachmee.com/ext/I011/853/main?site=6&validator=...).",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://job-boards.greenhouse.io/greenhouse"
+                },
+                {
+                    "url": "https://jobs.eu.lever.co/lever"
+                },
+                {
+                    "url": "https://career.teamtailor.com/jobs"
+                }
+            ]
+        },
+        "companies": {
+            "title": "Companies by ATS and board name",
+            "type": "array",
+            "description": "Alternative to URLs: choose the ATS and enter the company's board name - the part after the domain, e.g. 'figma' for boards.greenhouse.io/figma, 'linear' for jobs.ashbyhq.com/linear, 'acme' for acme.teamtailor.com. SmartRecruiters uses the case-sensitive company id (e.g. 'BoschGroup'). The optional name replaces the company name in the output. Workday uses 'tenant.wdN/site' (e.g. 'adobe.wd5/external_experienced' for https://adobe.wd5.myworkdayjobs.com/external_experienced) - or simply paste the career-site URL. Varbi uses the subdomain ('kth' for kth.varbi.com), Jobylon the company number ('3142' for emp.jobylon.com/companies/3142-lkab) and ReachMee 'installation-customer-site' ('I011-853-6' for web103.reachmee.com/ext/I011/853/main?site=6).",
+            "editor": "schemaBased",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "ats": {
+                        "title": "ATS",
+                        "type": "string",
+                        "description": "Applicant tracking system that hosts the job board.",
+                        "editor": "select",
+                        "enum": [
+                            "greenhouse",
+                            "lever",
+                            "ashby",
+                            "smartrecruiters",
+                            "recruitee",
+                            "workable",
+                            "personio",
+                            "teamtailor",
+                            "easycruit",
+                            "jobylon",
+                            "reachmee",
+                            "varbi",
+                            "workday",
+                            "bamboohr",
+                            "breezy",
+                            "pinpoint",
+                            "rippling",
+                            "jazzhr",
+                            "gem"
+                        ],
+                        "enumTitles": [
+                            "Greenhouse",
+                            "Lever",
+                            "Ashby",
+                            "SmartRecruiters",
+                            "Recruitee",
+                            "Workable",
+                            "Personio",
+                            "Teamtailor",
+                            "EasyCruit",
+                            "Jobylon",
+                            "ReachMee",
+                            "Varbi",
+                            "Workday",
+                            "BambooHR",
+                            "Breezy HR",
+                            "Pinpoint",
+                            "Rippling",
+                            "JazzHR",
+                            "Gem"
+                        ]
+                    },
+                    "slug": {
+                        "title": "Board name / company id",
+                        "type": "string",
+                        "description": "For example 'figma' (Greenhouse), 'spotify' (Lever), 'BoschGroup' (SmartRecruiters), 'acme' / 'jobs.acme.com' (Teamtailor custom domain), 'kth' (Varbi), '3142' (Jobylon) or 'I011-853-6' (ReachMee).",
+                        "editor": "textfield"
+                    },
+                    "name": {
+                        "title": "Company name (optional)",
+                        "type": "string",
+                        "description": "Display name to use in the 'company' field (Lever and Ashby do not publish one).",
+                        "editor": "textfield"
+                    }
+                },
+                "required": [
+                    "ats",
+                    "slug"
+                ]
+            },
+            "prefill": [
+                {
+                    "ats": "workable",
+                    "slug": "careers",
+                    "name": "Workable"
+                }
+            ]
+        },
+        "descriptionFormat": {
+            "title": "Job description format",
+            "type": "string",
+            "description": "Plain text is clean and readable (paragraphs and '- ' bullet points). HTML is sanitized (formatting tags only, no scripts or styles). 'None' skips descriptions: fastest, and for ATS that need one request per job (SmartRecruiters, EasyCruit, Workday, BambooHR, Pinpoint, Rippling, JazzHR, Varbi, Jobylon, ReachMee) it avoids those requests unless a filter needs a detail.",
+            "editor": "select",
+            "enum": [
+                "text",
+                "html",
+                "both",
+                "none"
+            ],
+            "enumTitles": [
+                "Plain text (recommended)",
+                "Clean HTML",
+                "Both text and HTML",
+                "No description (fastest)"
+            ],
+            "default": "text"
+        },
+        "titleKeywords": {
+            "sectionCaption": "Filters",
+            "sectionDescription": "Filters are applied before anything is saved, so you only pay for matching jobs.",
+            "title": "Title contains any of",
+            "type": "array",
+            "description": "Keep only jobs whose title contains at least one of these words or phrases (case-insensitive, accents ignored). Keywords of up to 3 characters such as 'AI', 'QA' or 'IT' match whole words only. Leave empty to keep all jobs.",
+            "editor": "stringList",
+            "example": [
+                "engineer",
+                "developer",
+                "data"
+            ]
+        },
+        "excludeTitleKeywords": {
+            "title": "Title must not contain",
+            "type": "array",
+            "description": "Drop jobs whose title contains any of these words or phrases (same matching rules as above).",
+            "editor": "stringList",
+            "example": [
+                "intern",
+                "sales"
+            ]
+        },
+        "locations": {
+            "title": "Locations",
+            "type": "array",
+            "description": "Keep only jobs whose location matches one of these terms: a city, region or country as text (case-insensitive substring), e.g. 'Oslo', 'London', 'Remote'. Country names in English or the local language and ISO codes (e.g. 'Norway', 'Norge', 'NO', 'Sverige', 'UK') also match jobs in that country.",
+            "editor": "stringList",
+            "example": [
+                "Oslo",
+                "Stockholm",
+                "Remote"
+            ]
+        },
+        "remoteOnly": {
+            "title": "Remote jobs only",
+            "type": "boolean",
+            "description": "Keep only jobs marked as fully remote (by the ATS, or 'Remote' in the location). Hybrid jobs are excluded.",
+            "editor": "checkbox",
+            "default": false
+        },
+        "postedWithinDays": {
+            "title": "Posted within the last N days",
+            "type": "integer",
+            "description": "Keep only jobs published in the last N days (uses the posting date, or the last-updated date when the ATS has no posting date). Jobs without any date are dropped when this is set.",
+            "editor": "number",
+            "minimum": 1,
+            "maximum": 3650,
+            "unit": "days"
+        },
+        "maxJobsPerCompany": {
+            "title": "Max jobs per company",
+            "type": "integer",
+            "description": "Save at most this many jobs per company (newest first, after filters). Leave empty for all jobs.",
+            "editor": "number",
+            "minimum": 1,
+            "prefill": 5,
+            "unit": "jobs"
+        },
+        "onlyNewJobs": {
+            "sectionCaption": "Monitoring",
+            "sectionDescription": "Schedule the Actor (e.g. daily) and get only jobs that appeared since the previous run.",
+            "title": "Only new jobs since previous runs",
+            "type": "boolean",
+            "description": "Remember the jobs saved in earlier runs (in a named key-value store in your account) and save only jobs not seen before. The first run returns all current jobs. Only saved jobs are remembered, so changing filters can bring in older jobs that now match.",
+            "editor": "checkbox",
+            "default": false
+        },
+        "monitoringId": {
+            "title": "Monitoring ID",
+            "type": "string",
+            "description": "Name of the memory used by 'Only new jobs'. Use a different ID for each saved configuration or schedule (letters, digits, '-' and '_'). Change it to start over.",
+            "editor": "textfield",
+            "pattern": "^[A-Za-z0-9_-]{1,40}$",
+            "default": "default"
+        },
+        "redactContacts": {
+            "sectionCaption": "Privacy & performance",
+            "title": "Remove e-mails and phone numbers from descriptions",
+            "type": "boolean",
+            "description": "Replace e-mail addresses and phone numbers inside job descriptions with '[email redacted]' / '[phone redacted]'. Recruiter names, e-mails and phone fields from the ATS are never included in the output either way.",
+            "editor": "checkbox",
+            "default": true
+        },
+        "maxConcurrency": {
+            "title": "Max parallel requests",
+            "type": "integer",
+            "description": "How many requests may run at the same time (companies are processed in parallel). At most 3 requests run against the same host at once regardless of this value.",
+            "editor": "number",
+            "minimum": 1,
+            "maximum": 20,
+            "default": 5
+        }
+    }
+}

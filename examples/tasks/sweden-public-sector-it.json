@@ -1,0 +1,53 @@
+{
+  "title": "IT and data jobs in Swedish public sector (Varbi and ReachMee)",
+  "description": "IT, software and data roles at Swedish agencies, municipalities and universities: Migrationsverket, Nacka kommun, Kustbevakningen and Uppsala University on Varbi; Gothenburg University, Linköping University and Arbetsgivarverket on ReachMee.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      {
+        "ats": "varbi",
+        "slug": "migrationsverket"
+      },
+      {
+        "ats": "varbi",
+        "slug": "nacka"
+      },
+      {
+        "ats": "varbi",
+        "slug": "kustbevakningen"
+      },
+      {
+        "ats": "varbi",
+        "slug": "uu"
+      },
+      {
+        "ats": "reachmee",
+        "slug": "I005-1035-6",
+        "name": "Göteborgs universitet"
+      },
+      {
+        "ats": "reachmee",
+        "slug": "I011-853-6",
+        "name": "Linköpings universitet"
+      },
+      {
+        "ats": "reachmee",
+        "slug": "I021-1746-6",
+        "name": "Arbetsgivarverket"
+      }
+    ],
+    "titleKeywords": [
+      "IT",
+      "utvecklare",
+      "developer",
+      "data",
+      "analytiker",
+      "analyst",
+      "arkitekt",
+      "architect",
+      "systemförvaltare",
+      "informationssäkerhet"
+    ],
+    "descriptionFormat": "text"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Software and data jobs with salary ranges (Lever)",
+  "description": "Software, data and machine-learning openings in the United States at companies that hire through Lever and publish pay ranges: Zoox, Match Group, Outreach and Belvedere Trading. The salary field holds the published range.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "lever", "slug": "zoox" },
+      { "ats": "lever", "slug": "matchgroup" },
+      { "ats": "lever", "slug": "outreach" },
+      { "ats": "lever", "slug": "belvederetrading" }
+    ],
+    "titleKeywords": ["software", "data", "machine learning", "ML", "backend", "frontend", "android", "iOS", "platform engineer"],
+    "excludeTitleKeywords": ["sourcing", "talent", "recruit"],
+    "locations": ["United States"],
+    "descriptionFormat": "text"
+  }
+}

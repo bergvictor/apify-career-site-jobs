@@ -1,0 +1,228 @@
+{
+ "offers": [
+  {
+   "max_hours": null,
+   "options_title": "off",
+   "locations_question": "What is your preferred work location?",
+   "position": 122,
+   "translations": {},
+   "country_code": "IN",
+   "location": "Ahmedabad, Gujarāt, India",
+   "careers_apply_url": "https://o2h.recruitee.com/o/seniorprincipal-scientist-analytical/c/new",
+   "options_phone": "required",
+   "country": "India",
+   "options_cv": "required",
+   "employment_type_code": "fulltime_permanent",
+   "guid": "t71od",
+   "dynamic_fields": [],
+   "highlight": null,
+   "city": "Ahmedabad",
+   "min_hours": null,
+   "company_name": "o2h Group",
+   "on_site": true,
+   "state_name": "Gujarāt",
+   "salary": {
+    "max": null,
+    "min": null,
+    "period": null,
+    "currency": null
+   },
+   "careers_url": "https://o2h.recruitee.com/o/seniorprincipal-scientist-analytical",
+   "state_code": "GJ",
+   "education_code": "master_degree",
+   "sharing_image": null,
+   "options_salutation": "off",
+   "min_hours_per_week": null,
+   "mailbox_email": "job.t71od@o2h.recruitee.com",
+   "experience_code": "experienced",
+   "cover_image": null,
+   "options_cover_letter": "optional",
+   "tags": [
+    "2D NMR",
+    "Advance NMR",
+    "Analytical",
+    "CRO",
+    "HPLC",
+    "LCMS",
+    "NMR",
+    "PREPHPLC",
+    "Troubleshooting",
+    "method development",
+    "method validation"
+   ],
+   "slug": "seniorprincipal-scientist-analytical",
+   "published_at": "2026-07-07 05:27:01 UTC",
+   "locations_question_required": true,
+   "locations": [
+    {
+     "id": 99626,
+     "name": "Ahmedabad",
+     "state": "Gujarāt",
+     "country": "India",
+     "city": "Ahmedabad",
+     "translations": {
+      "en": {
+       "name": "Ahmedabad",
+       "city": "Ahmedabad",
+       "postal_code": "380015",
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "IN",
+     "postal_code": "380015",
+     "state_code": "GJ",
+     "street": null,
+     "note": null
+    }
+   ],
+   "department": "Analytical",
+   "close_at": null,
+   "max_hours_per_week": null,
+   "category_code": "biotech_pharma",
+   "description": "<p class=\"MsoNormal\" style=\"text-align:start;\">Senior/Principal Scientist:</p><ul><li><p>10+ years of experience in CRO with hands-on experience in LCMS/Prep. HPLC/NMR/HPLC method development for NCE Molecules in analytical scale.</p></li></ul><ul><li><p>Proficiency in various purification techniques.</p></li><li><p>Strong understanding of various column chemistries.</p></li><li><p>Skilled in troubleshooting, instrument maintenance, and calibration.</p></li><li><p>Lead, train, coach, and mentor a team of motivated young scientists.</p>",
+   "created_at": "2026-01-31 11:02:21 UTC",
+   "hybrid": false,
+   "options_photo": "off",
+   "sharing_description": "Senior/Principal Scientist:10+ years of experience in CRO with hands-on experience in LCMS/Prep. HPLC/NMR/HPLC method development for NCE Molecules in analytical scale.Proficiency in various purificat",
+   "sharing_title": "Senior/Principal Scientist - Analytical",
+   "remote": false,
+   "requirements": "<ul><li><p><span style=\"color:#121317\">Have a passion for Prep. HPLC/LCMS /NMR/HPLC analysis and characterization techniques, as well as being open to continuous learning and education.</span></p></li><li><p><span style=\"color:#121317\">Interpersonal skills to interact effectively with people in other departments.</span></p></li><li><p><span style=\"color:#121317\">Creative thinking to spot new techniques and growth opportunities.</span></p></li><li><p><span style=\"color:#121317\">Be highly organized with the ability to work independently as well as maintain team cohesion in a fast-paced environment.</span></p>",
+   "open_questions": [
+    {
+     "id": 3725871,
+     "position": 1,
+     "options": {},
+     "required": true,
+     "body": "Your total years of industrial experience?",
+     "kind": "string",
+     "translations": {
+      "en": {
+       "body": "Your total years of industrial experience?"
+      }
+     },
+     "open_question_options": []
+    }
+   ],
+   "id": 2454091,
+   "postal_code": "380015",
+   "updated_at": "2026-08-20 04:38:30 UTC",
+   "locations_question_type": "multiple_choice",
+   "status": "published",
+   "title": "Senior/Principal Scientist - Analytical",
+   "location_question_visible": false
+  },
+  {
+   "max_hours": null,
+   "options_title": "off",
+   "locations_question": "What is your preferred work location?",
+   "position": 122,
+   "translations": {},
+   "country_code": "IN",
+   "location": "Ahmedabad, Gujarāt, India",
+   "careers_apply_url": "https://o2h.recruitee.com/o/remote-data-engineer/c/new",
+   "options_phone": "required",
+   "country": "India",
+   "options_cv": "required",
+   "employment_type_code": "parttime_permanent",
+   "guid": "t71od",
+   "dynamic_fields": [],
+   "highlight": null,
+   "city": "Ahmedabad",
+   "min_hours": null,
+   "company_name": "o2h Group",
+   "on_site": false,
+   "state_name": "Gujarāt",
+   "salary": {
+    "min": "60000",
+    "max": "75000",
+    "period": "year",
+    "currency": "EUR"
+   },
+   "careers_url": "https://o2h.recruitee.com/o/remote-data-engineer",
+   "state_code": "GJ",
+   "education_code": "master_degree",
+   "sharing_image": null,
+   "options_salutation": "off",
+   "min_hours_per_week": null,
+   "mailbox_email": "job.t71od@o2h.recruitee.com",
+   "experience_code": "mid_level",
+   "cover_image": null,
+   "options_cover_letter": "optional",
+   "tags": [
+    "2D NMR",
+    "Advance NMR",
+    "Analytical",
+    "CRO",
+    "HPLC",
+    "LCMS",
+    "NMR",
+    "PREPHPLC",
+    "Troubleshooting",
+    "method development",
+    "method validation"
+   ],
+   "slug": "remote-data-engineer",
+   "published_at": "2026-07-07 05:27:01 UTC",
+   "locations_question_required": true,
+   "locations": [
+    {
+     "id": 99626,
+     "name": "Ahmedabad",
+     "state": "Gujarāt",
+     "country": "India",
+     "city": "Ahmedabad",
+     "translations": {
+      "en": {
+       "name": "Ahmedabad",
+       "city": "Ahmedabad",
+       "postal_code": "380015",
+       "street": null,
+       "note": null
+      }
+     },
+     "country_code": "IN",
+     "postal_code": "380015",
+     "state_code": "GJ",
+     "street": null,
+     "note": null
+    }
+   ],
+   "department": "Analytical",
+   "close_at": null,
+   "max_hours_per_week": null,
+   "category_code": "biotech_pharma",
+   "description": "<p class=\"MsoNormal\" style=\"text-align:start;\">Senior/Principal Scientist:</p><ul><li><p>10+ years of experience in CRO with hands-on experience in LCMS/Prep. HPLC/NMR/HPLC method development for NCE Molecules in analytical scale.</p></li></ul><ul><li><p>Proficiency in various purification techniques.</p></li><li><p>Strong understanding of various column chemistries.</p></li><li><p>Skilled in troubleshooting, instrument maintenance, and calibration.</p></li><li><p>Lead, train, coach, and mentor a team of motivated young scientists.</p>",
+   "created_at": "2026-01-31 11:02:21 UTC",
+   "hybrid": false,
+   "options_photo": "off",
+   "sharing_description": "Senior/Principal Scientist:10+ years of experience in CRO with hands-on experience in LCMS/Prep. HPLC/NMR/HPLC method development for NCE Molecules in analytical scale.Proficiency in various purificat",
+   "sharing_title": "Senior/Principal Scientist - Analytical",
+   "remote": true,
+   "requirements": "<ul><li><p><span style=\"color:#121317\">Have a passion for Prep. HPLC/LCMS /NMR/HPLC analysis and characterization techniques, as well as being open to continuous learning and education.</span></p></li><li><p><span style=\"color:#121317\">Interpersonal skills to interact effectively with people in other departments.</span></p></li><li><p><span style=\"color:#121317\">Creative thinking to spot new techniques and growth opportunities.</span></p></li><li><p><span style=\"color:#121317\">Be highly organized with the ability to work independently as well as maintain team cohesion in a fast-paced environment.</span></p>",
+   "open_questions": [
+    {
+     "id": 3725871,
+     "position": 1,
+     "options": {},
+     "required": true,
+     "body": "Your total years of industrial experience?",
+     "kind": "string",
+     "translations": {
+      "en": {
+       "body": "Your total years of industrial experience?"
+      }
+     },
+     "open_question_options": []
+    }
+   ],
+   "id": 999001,
+   "postal_code": "380015",
+   "updated_at": "2026-08-20 04:38:30 UTC",
+   "locations_question_type": "multiple_choice",
+   "status": "published",
+   "title": "Remote Data Engineer",
+   "location_question_visible": false
+  }
+ ]
+}

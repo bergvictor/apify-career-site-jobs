@@ -1,0 +1,18 @@
+{
+  "title": "Data and AI jobs at Salesforce, Adobe, Intel, Cisco (Workday)",
+  "description": "Data, analytics, machine-learning and AI openings in the United States from the Workday career sites of Salesforce, Adobe, Intel and Cisco, up to the 50 newest per company, with account executive, business development and counsel roles left out.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "workday", "slug": "salesforce.wd12/External_Career_Site", "name": "Salesforce" },
+      { "ats": "workday", "slug": "adobe.wd5/external_experienced", "name": "Adobe" },
+      { "ats": "workday", "slug": "intel.wd1/External", "name": "Intel" },
+      { "ats": "workday", "slug": "cisco.wd5/Cisco_Careers", "name": "Cisco" }
+    ],
+    "titleKeywords": ["data", "analytics", "machine learning", "AI", "ML", "LLM"],
+    "excludeTitleKeywords": ["data center", "datacenter", "account executive", "business development", "counsel"],
+    "locations": ["United States"],
+    "maxJobsPerCompany": 50,
+    "descriptionFormat": "text"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "startUrls": [
+    { "url": "https://job-boards.greenhouse.io/greenhouse" },
+    { "url": "https://jobs.eu.lever.co/lever" },
+    { "url": "https://career.teamtailor.com/jobs" }
+  ],
+  "companies": [ { "ats": "workable", "slug": "careers", "name": "Workable" } ]
+}

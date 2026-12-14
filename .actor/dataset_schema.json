@@ -1,0 +1,447 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "type": "object",
+        "properties": {
+            "id": {
+                "type": "string",
+                "title": "ID",
+                "description": "Stable unique ID: '<ats>:<companySlug>:<atsJobId>'.",
+                "example": "greenhouse:figma:5426468004"
+            },
+            "atsJobId": {
+                "type": "string",
+                "title": "ATS job ID",
+                "description": "The job's ID in the ATS.",
+                "example": "5426468004"
+            },
+            "ats": {
+                "type": "string",
+                "title": "ATS",
+                "description": "Applicant tracking system the job came from.",
+                "enum": [
+                    "greenhouse",
+                    "lever",
+                    "ashby",
+                    "smartrecruiters",
+                    "recruitee",
+                    "workable",
+                    "personio",
+                    "teamtailor",
+                    "easycruit",
+                    "workday",
+                    "bamboohr",
+                    "breezy",
+                    "pinpoint",
+                    "rippling",
+                    "jazzhr",
+                    "gem",
+                    "jobylon",
+                    "reachmee",
+                    "varbi"
+                ],
+                "example": "greenhouse"
+            },
+            "company": {
+                "type": "string",
+                "title": "Company",
+                "description": "Company name published by the ATS (falls back to the board name for Lever and Ashby, or the name given in the input).",
+                "example": "Figma"
+            },
+            "companySlug": {
+                "type": "string",
+                "title": "Company board name",
+                "description": "Board token / company id / subdomain in the ATS.",
+                "example": "figma"
+            },
+            "title": {
+                "type": "string",
+                "title": "Job title",
+                "example": "Account Executive, Enterprise"
+            },
+            "department": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Department",
+                "example": "Sales"
+            },
+            "team": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Team",
+                "example": "Experience"
+            },
+            "location": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Location",
+                "description": "Primary location as displayed by the ATS.",
+                "example": "San Francisco, CA"
+            },
+            "locations": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "title": "All locations",
+                "example": [
+                    "San Francisco, CA",
+                    "New York, NY"
+                ]
+            },
+            "country": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Country",
+                "description": "ISO 3166-1 alpha-2 code of the primary location (from the ATS, or parsed from the location text when possible).",
+                "example": "US"
+            },
+            "countries": {
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "title": "All countries",
+                "example": [
+                    "US"
+                ]
+            },
+            "workplaceType": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Workplace type",
+                "enum": [
+                    "remote",
+                    "hybrid",
+                    "onsite",
+                    null
+                ],
+                "example": "hybrid"
+            },
+            "isRemote": {
+                "type": "boolean",
+                "title": "Remote",
+                "description": "True only when the job is known to be fully remote.",
+                "example": false
+            },
+            "employmentType": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Employment type",
+                "enum": [
+                    "full-time",
+                    "part-time",
+                    "contract",
+                    "temporary",
+                    "internship",
+                    "volunteer",
+                    null
+                ],
+                "example": "full-time"
+            },
+            "seniority": {
+                "type": "string",
+                "title": "Seniority (heuristic)",
+                "enum": [
+                    "intern",
+                    "junior",
+                    "mid",
+                    "senior",
+                    "lead",
+                    "manager",
+                    "director",
+                    "executive"
+                ],
+                "description": "Rule-based from the title, then the ATS's own level; 'mid' when nothing indicates a level.",
+                "example": "senior"
+            },
+            "postedAt": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Posted at",
+                "description": "ISO 8601 UTC. Empty when the ATS publishes no posting date (ReachMee career sites, some JazzHR job pages).",
+                "example": "2026-09-30T14:05:00Z"
+            },
+            "updatedAt": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Updated at",
+                "description": "ISO 8601 UTC.",
+                "example": "2026-10-08T09:37:08Z"
+            },
+            "jobUrl": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Job URL",
+                "example": "https://boards.greenhouse.io/figma/jobs/5426468004"
+            },
+            "applyUrl": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Apply URL",
+                "example": "https://jobs.lever.co/spotify/2193db3f-77c5-43b8-b030-8f92c9882bf1/apply"
+            },
+            "salary": {
+                "type": [
+                    "object",
+                    "null"
+                ],
+                "title": "Salary",
+                "description": "Only when the ATS publishes a structured range (Greenhouse pay transparency, Lever, Ashby, Recruitee).",
+                "properties": {
+                    "min": {
+                        "type": [
+                            "number",
+                            "null"
+                        ]
+                    },
+                    "max": {
+                        "type": [
+                            "number",
+                            "null"
+                        ]
+                    },
+                    "currency": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    },
+                    "interval": {
+                        "type": [
+                            "string",
+                            "null"
+                        ],
+                        "enum": [
+                            "year",
+                            "month",
+                            "week",
+                            "day",
+                            "hour",
+                            null
+                        ]
+                    },
+                    "text": {
+                        "type": [
+                            "string",
+                            "null"
+                        ]
+                    }
+                },
+                "example": {
+                    "min": 165000,
+                    "max": 190000,
+                    "currency": "USD",
+                    "interval": "year",
+                    "text": null
+                }
+            },
+            "description": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Description",
+                "description": "Plain text or clean HTML depending on 'descriptionFormat'; e-mails and phone numbers removed when 'redactContacts' is on."
+            },
+            "descriptionHtml": {
+                "type": [
+                    "string",
+                    "null"
+                ],
+                "title": "Description (HTML)",
+                "description": "Only with descriptionFormat = 'both'."
+            },
+            "sourceUrl": {
+                "type": "string",
+                "title": "Source URL",
+                "description": "The input URL (or board URL) this job was collected from."
+            },
+            "scrapedAt": {
+                "type": "string",
+                "title": "Scraped at",
+                "description": "ISO 8601 UTC time of the run.",
+                "example": "2026-10-11T07:00:00Z"
+            }
+        },
+        "required": [
+            "id",
+            "ats",
+            "company",
+            "companySlug",
+            "title",
+            "scrapedAt"
+        ]
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "company",
+                    "title",
+                    "location",
+                    "workplaceType",
+                    "seniority",
+                    "employmentType",
+                    "postedAt",
+                    "jobUrl"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "company": {
+                        "label": "Company",
+                        "format": "text"
+                    },
+                    "title": {
+                        "label": "Job title",
+                        "format": "text"
+                    },
+                    "location": {
+                        "label": "Location",
+                        "format": "text"
+                    },
+                    "workplaceType": {
+                        "label": "Workplace",
+                        "format": "text"
+                    },
+                    "seniority": {
+                        "label": "Seniority",
+                        "format": "text"
+                    },
+                    "employmentType": {
+                        "label": "Type",
+                        "format": "text"
+                    },
+                    "postedAt": {
+                        "label": "Posted",
+                        "format": "date"
+                    },
+                    "jobUrl": {
+                        "label": "Job URL",
+                        "format": "link"
+                    }
+                }
+            }
+        },
+        "details": {
+            "title": "Details & salary",
+            "transformation": {
+                "fields": [
+                    "company",
+                    "title",
+                    "department",
+                    "team",
+                    "country",
+                    "locations",
+                    "workplaceType",
+                    "employmentType",
+                    "seniority",
+                    "salary",
+                    "postedAt",
+                    "updatedAt",
+                    "ats",
+                    "applyUrl"
+                ],
+                "flatten": [
+                    "salary"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "company": {
+                        "label": "Company",
+                        "format": "text"
+                    },
+                    "title": {
+                        "label": "Job title",
+                        "format": "text"
+                    },
+                    "department": {
+                        "label": "Department",
+                        "format": "text"
+                    },
+                    "team": {
+                        "label": "Team",
+                        "format": "text"
+                    },
+                    "country": {
+                        "label": "Country",
+                        "format": "text"
+                    },
+                    "locations": {
+                        "label": "Locations",
+                        "format": "array"
+                    },
+                    "workplaceType": {
+                        "label": "Workplace",
+                        "format": "text"
+                    },
+                    "employmentType": {
+                        "label": "Type",
+                        "format": "text"
+                    },
+                    "seniority": {
+                        "label": "Seniority",
+                        "format": "text"
+                    },
+                    "salary.min": {
+                        "label": "Salary min",
+                        "format": "number"
+                    },
+                    "salary.max": {
+                        "label": "Salary max",
+                        "format": "number"
+                    },
+                    "salary.currency": {
+                        "label": "Currency",
+                        "format": "text"
+                    },
+                    "salary.interval": {
+                        "label": "Per",
+                        "format": "text"
+                    },
+                    "postedAt": {
+                        "label": "Posted",
+                        "format": "date"
+                    },
+                    "updatedAt": {
+                        "label": "Updated",
+                        "format": "date"
+                    },
+                    "ats": {
+                        "label": "ATS",
+                        "format": "text"
+                    },
+                    "applyUrl": {
+                        "label": "Apply URL",
+                        "format": "link"
+                    }
+                }
+            }
+        }
+    }
+}

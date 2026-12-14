@@ -1,0 +1,66 @@
+{
+ "name": "Workable",
+ "description": "<p><strong>About Workable</strong></p><p>Workable helps companies find and manage their most valuable asset: people. Since 2012, over 30,000 organizations have trusted Workable to hire more than 2.1 million candidates—and that number keeps growing. Our platform is built on a simple idea: recruiting and HR should be fast, collaborative, and human. Driven by curiosity and backed by technology, we’re building tools that empower businesses to attract top talent, streamline communication, and scale with confidence.</p>",
+ "jobs": [
+  {
+   "title": "Renewals Coordinator",
+   "shortcode": "94F9E30E22",
+   "code": null,
+   "employment_type": "Full-time",
+   "telecommuting": false,
+   "department": "Revenue",
+   "url": "https://apply.workable.com/j/94F9E30E22",
+   "shortlink": "https://apply.workable.com/j/94F9E30E22",
+   "application_url": "https://apply.workable.com/j/94F9E30E22/apply",
+   "published_on": "2026-10-06",
+   "created_at": "2026-09-24",
+   "country": "Greece",
+   "city": "Athens",
+   "state": "",
+   "education": null,
+   "experience": "Entry level",
+   "function": "",
+   "industry": "Computer Software",
+   "locations": [
+    {
+     "country": "Greece",
+     "countryCode": "GR",
+     "city": "Athens",
+     "region": null,
+     "hidden": false
+    }
+   ],
+   "description": "<p>Workable covers the full hiring-to-employment lifecycle in one platform. A mature applicant tracking system, with access to 200+ job boards and 400M+ candidate profiles, sits alongside employee management, onboarding, time tracking, and performance tools. In 2026, Workable launched the first end-to-end AI recruiting agent: it sources, screens, and qualifies candidates autonomously. Over 6,000 companies in 100+ countries use Workable. 35,000+ companies have hired through it, making 2.1 million hires and counting.</p>"
+  },
+  {
+   "title": "Senior Product Manager",
+   "shortcode": "A3269A621A",
+   "code": "",
+   "employment_type": "Full-time",
+   "telecommuting": false,
+   "department": "R&D",
+   "url": "https://apply.workable.com/j/A3269A621A",
+   "shortlink": "https://apply.workable.com/j/A3269A621A",
+   "application_url": "https://apply.workable.com/j/A3269A621A/apply",
+   "published_on": "2026-10-08",
+   "created_at": "2026-10-08",
+   "country": "Greece",
+   "city": "Athens",
+   "state": "Attica",
+   "education": "Bachelor's Degree",
+   "experience": "Mid-Senior level",
+   "function": "Product Management",
+   "industry": "Computer Software",
+   "locations": [
+    {
+     "country": "Greece",
+     "countryCode": "GR",
+     "city": "Athens",
+     "region": "Attica",
+     "hidden": false
+    }
+   ],
+   "description": "<p>Workable makes software to help companies find and hire great people. We <em>get</em> recruiting and its role in building healthy workplaces — which is why we’re proud more than 20,000 teams around the world use Workable to do exactly that.</p><p>And while we take recruiting seriously, we don’t take <em>ourselves</em> too seriously. At Workable, you’ll find smart people who have fun, learn and innovate, and help others do the same. We brainstorm, we laugh, and, occasionally, we party (there’s a lot to celebrate), but we also appreciate people’s need for quiet time and focused work. We respect everyone, we hire the best, and make sure every experience is special.</p>"
+  }
+ ]
+}

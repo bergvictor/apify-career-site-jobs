@@ -1,0 +1,17 @@
+{
+  "title": "US product and design roles with salary ranges",
+  "description": "Product manager and product designer openings in the United States at companies that publish pay ranges: Figma and Discord (Greenhouse), Ramp, Notion and Linear (Ashby). The salary field holds the published range.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "greenhouse", "slug": "figma" },
+      { "ats": "greenhouse", "slug": "discord" },
+      { "ats": "ashby", "slug": "ramp" },
+      { "ats": "ashby", "slug": "notion" },
+      { "ats": "ashby", "slug": "linear" }
+    ],
+    "titleKeywords": ["product manager", "product designer", "product lead"],
+    "locations": ["United States"],
+    "descriptionFormat": "text"
+  }
+}

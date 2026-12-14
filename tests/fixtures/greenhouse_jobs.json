@@ -1,0 +1,167 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4868517004,
+   "location": {
+    "name": "San Francisco, CA • New York, NY • United States"
+   },
+   "metadata": null,
+   "id": 5426468004,
+   "updated_at": "2026-07-22T05:37:08-04:00",
+   "requisition_id": "1451",
+   "title": "Account Executive, Enterprise",
+   "company_name": "Figma",
+   "first_published": "2025-01-28T18:57:29-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you&#x27;re brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you&#x27;re excited to shape the future of design and collaboration, join us!&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We are looking for an Enterprise Account Executive who will play a critical role driving sales and maximizing revenue with our Enterprise customers. You will be responsible for targeting, building and nurturing positive relationships with key executive level decision-makers, understanding complex business needs, and delivering innovative solutions across our product suite. This is an opportunity to accelerate your career, learn from leading sellers in the industry and build an incredible network of cross functional partners at Figma.&lt;/p&gt;&lt;p&gt;Questions? Email jane.doe@example.com or call +47 912 34 567.&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4016255004,
+     "name": "Sales",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4024285004,
+     "name": "US",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4033142004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app4.greenhouse.io/ai_opt_out_request/job_post/5426468004/ai_opt_out",
+   "pay_input_ranges": [
+    {
+     "min_cents": 16500000,
+     "max_cents": 19000000,
+     "currency_type": "USD",
+     "title": "Annual Base Salary Range:",
+     "blurb": "<p><strong><span style=\"font-size: 16px;\">Pay Transparency Disclosure</span></strong></p>\n<p>Job level and actual compensation will be decided based on factors including, but not limited to, individual qualifications objectively assessed during the interview process (including skills and prior relevant experience, potential impact, and scope of role), market demands, and specific work location.&nbsp;</p>"
+    }
+   ]
+  },
+  {
+   "absolute_url": "https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4949654004,
+   "location": {
+    "name": "Bengaluru, India"
+   },
+   "metadata": [
+    {
+     "id": 1,
+     "name": "Employment Type",
+     "value": "Full-time",
+     "value_type": "single_select"
+    },
+    {
+     "id": 2,
+     "name": "Workplace Type",
+     "value": "Remote",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 5579204004,
+   "updated_at": "2026-07-22T05:37:08-04:00",
+   "requisition_id": "1759",
+   "title": "Account Executive, Enterprise (Bengaluru, India)",
+   "company_name": "Figma",
+   "first_published": "2025-07-21T23:53:16-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you&#x27;re brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you&#x27;re excited to shape the future of design and collaboration, join us!&lt;/p&gt;&lt;/div&gt;&lt;p&gt;We are looking for an Enterprise Account Executive who will play a critical role driving sales and maximizing revenue with our Enterprise customers. You will be responsible for targeting, building and nurturing positive relationships with key executive level decision-makers, understanding complex business needs, and delivering innovative solutions across our product suite. This is an opportunity to accelerate your career, learn from leading sellers in the industry and build an incredible network of cross functional partners at Figma.&lt;/p&gt;",
+   "departments": [
+    {
+     "id": 4016255004,
+     "name": "Sales",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4062994004,
+     "name": "Bengaluru, India",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4027787004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app4.greenhouse.io/ai_opt_out_request/job_post/5579204004/ai_opt_out",
+   "pay_input_ranges": []
+  },
+  {
+   "absolute_url": "https://job-boards.eu.greenhouse.io/jetbrains/jobs/4932739101",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": true,
+     "requires_processing_consent": false,
+     "requires_retention_consent": true,
+     "retention_period": 2190,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 4503510101,
+   "location": {
+    "name": "Prague, Czech Republic"
+   },
+   "metadata": [
+    {
+     "id": 11295787101,
+     "name": "Job Category",
+     "value": "Backoffice",
+     "value_type": "single_select"
+    },
+    {
+     "id": 11295751101,
+     "name": "Team",
+     "value": "Finance",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 4932739101,
+   "updated_at": "2026-09-14T04:35:03-04:00",
+   "requisition_id": "P-3807200123, P-3404319675",
+   "title": "Accounts Payable Specialist",
+   "company_name": "JetBrains",
+   "first_published": "2026-08-10T10:16:33-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "pay_input_ranges": [],
+   "content": "&lt;p&gt;JetBrains EU board job.&lt;/p&gt;",
+   "departments": [],
+   "offices": []
+  }
+ ],
+ "meta": {
+  "total": 3
+ }
+}

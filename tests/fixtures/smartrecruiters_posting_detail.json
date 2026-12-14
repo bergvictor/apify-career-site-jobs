@@ -1,0 +1,167 @@
+{
+ "id": "744000154830680",
+ "name": "APONTADOR DE PRODUÇÃO (36158)",
+ "uuid": "c31dd208-0d66-434e-8aef-cd36f9c0928a",
+ "jobId": "11b715d6-d9cd-4fc7-ba68-afe162bbc5fb",
+ "jobAdId": "f4a13083-fc28-457b-b00b-12b0a27cb7de",
+ "defaultJobAd": true,
+ "refNumber": "REF298231U",
+ "company": {
+  "name": "Bosch Group",
+  "identifier": "BoschGroup"
+ },
+ "location": {
+  "city": "Curitiba",
+  "region": "PR",
+  "country": "br",
+  "address": "Avenida Juscelino Kubitschek de Oliveira - Ld",
+  "remote": false,
+  "hybrid": false,
+  "latitude": "-25.4901584",
+  "longitude": "-49.3446295",
+  "fullLocation": "Curitiba, PR, Brazil"
+ },
+ "customField": [
+  {
+   "fieldId": "5abe2a4ab60a5e486a2d9b1d",
+   "fieldLabel": "Contract type",
+   "valueId": "1e46492b-d24f-460c-b095-38cf08a778d8",
+   "valueLabel": "Unlimited"
+  },
+  {
+   "fieldId": "5abe28e96d8bc56863dd9746",
+   "fieldLabel": "Tariff Area",
+   "valueId": "89e3308f-77ac-4db2-9957-49b221a76b0f",
+   "valueLabel": "Brazil Local Grades"
+  },
+  {
+   "fieldId": "586a997ee4b05fd937b86098",
+   "fieldLabel": "Legal Entity(acronym)",
+   "valueId": "8adcb306-e0ec-4495-965f-97ad717c3c61",
+   "valueLabel": "RBLA"
+  },
+  {
+   "fieldId": "586a99b5e4b0daa006ae1079",
+   "fieldLabel": "Working Location",
+   "valueId": "a6b67848-288a-4d59-8926-9d432da283f6",
+   "valueLabel": "Curitiba"
+  },
+  {
+   "fieldId": "5abe295a6d8bc56863dd9747",
+   "fieldLabel": "Global Salary Level",
+   "valueId": "4319a4d2-6690-4a34-ac0f-9d8c126f1af2",
+   "valueLabel": "Junior/ Lower Tariff"
+  },
+  {
+   "fieldId": "69ca83a2489188782a1e9f87",
+   "fieldLabel": "Direct Or Indirect",
+   "valueId": "0d8b2ae9-fc67-447b-9165-201f59f71e90",
+   "valueLabel": "Direct"
+  },
+  {
+   "fieldId": "5abe29f9b60a5e486a2d9b1c",
+   "fieldLabel": "Working hours",
+   "valueId": "60756b3e-dbab-4353-ac3a-0064d2bb27d8",
+   "valueLabel": "Full-time"
+  },
+  {
+   "fieldId": "586a9995e4b0daa006ae1078",
+   "fieldLabel": "Legal Entity",
+   "valueId": "ac40ae51-3cf3-4683-9bdd-9e334dd485be",
+   "valueLabel": "Robert Bosch Ltda."
+  },
+  {
+   "fieldId": "691cf1c93001c782b9560ab7",
+   "fieldLabel": "Division full name",
+   "valueId": "452d373f-a87b-44d4-a434-d35322829142",
+   "valueLabel": "Power Solutions"
+  },
+  {
+   "fieldId": "5abe27936d8bc56863dd9745",
+   "fieldLabel": "Position type",
+   "valueId": "e1a146c4-6212-4f0d-b2f6-060dd801354f",
+   "valueLabel": "Blue-collar workers"
+  },
+  {
+   "fieldId": "COUNTRY",
+   "fieldLabel": "Country/Region",
+   "valueId": "br",
+   "valueLabel": "Brazil"
+  },
+  {
+   "fieldId": "586a971ee4b0daa006ae1077",
+   "fieldLabel": "Brands",
+   "valueId": "default",
+   "valueLabel": "Bosch Group"
+  },
+  {
+   "fieldId": "586a996ce4b05fd937b86097",
+   "fieldLabel": "Working Country",
+   "valueId": "38ffb1d7-cfdc-48e1-a641-1e66623f5afb",
+   "valueLabel": "Brazil"
+  },
+  {
+   "fieldId": "586a9b22e4b05fd937b8609a",
+   "fieldLabel": "Local Grade",
+   "valueId": "31176212-1f2f-4ebf-86ad-a34fc35bf928",
+   "valueLabel": "BR_HD"
+  },
+  {
+   "fieldId": "586a99a5e4b05fd937b86099",
+   "fieldLabel": "Division",
+   "valueId": "be4d6fc1-6a9b-46e3-8a81-d5c3c23eae66",
+   "valueLabel": "PS"
+  }
+ ],
+ "releasedDate": "2026-10-10T14:19:07.559Z",
+ "creator": {
+  "name": "Jane Recruiter",
+  "avatarUrl": "https://example.com/jane.png"
+ },
+ "postingUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000154830680-apontador-de-producao-36158-",
+ "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000154830680-apontador-de-producao-36158-?oga=true",
+ "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/BoschGroup/publication/c31dd208-0d66-434e-8aef-cd36f9c0928a?dcr_ci=BoschGroup",
+ "jobAd": {
+  "sections": {
+   "companyDescription": {
+    "title": "Descrição da empresa",
+    "text": "<p>Na Bosch, moldamos o futuro por meio das inovações tecnológicas de alta qualidade e de serviços que despertam entusiasmo e melhoram a vida das pessoas. Temos uma promessa sólida para nossos colaboradores: crescemos juntos, gostamos do nosso trabalho e inspiramos uns aos outros. Junte-se a nós e sinta a diferença.</p>"
+   },
+   "jobDescription": {
+    "title": "Descrição da vaga",
+    "text": "<p><u><strong>1. Apontamentos e Controle de Manufatura</strong></u></p><p>- Realizar e auditar os apontamentos de produção diários no sistema integrado (SAP / MES), garantindo<br>\nsincronia entre o físico e o sistêmico.</p><p>- Efetuar o registro tempestivo e detalhado de refugos (sucata) e ordens de retrabalho, classificando<br>\nos motivos corretos conforme catálogo de defeitos.</p>"
+   },
+   "qualifications": {
+    "title": "Qualificações",
+    "text": "<p><u><strong>Obrigatórios:</strong></u></p><p>- Escolaridade: Ensino Médio completo</p><p>- Curso de Mecânica Básica</p><p>- Informática: conhecimento intermediário do Pacote Office (especialmente Excel para elaboração e<br>\nleitura de planilhas de controle).</p><p>- Vivência Operacional: experiência prévia em ambiente industrial fabril em funções correlatas<br>\n(apontador, operador líder, auxiliar de logística/estoque ou controle de produção).</p>"
+   },
+   "additionalInformation": {
+    "title": "Informações adicionais",
+    "text": "<p>- <u><strong>Prazo de candidatura: 16/10/2026 às 16:00</strong></u></p><p><u><strong>OBSERVAÇÕES:</strong></u></p><p>1. Candidate-se apenas uma vez</p><p>2. Atente-se para cadastrar seu e-mail corretamente. É através dele que será nossa comunicação</p><p>3. Se possível, anexe seu currículo. Dessa forma sua candidatura fica mais completa</p><p>Contato: recrutamento@example.com, tel. (11) 3333-4444</p>"
+   }
+  }
+ },
+ "active": true,
+ "visibility": "PUBLIC",
+ "industry": {
+  "id": "automotive",
+  "label": "Automotive"
+ },
+ "function": {
+  "id": "production",
+  "label": "Production"
+ },
+ "experienceLevel": {
+  "id": "entry_level",
+  "label": "Entry Level"
+ },
+ "typeOfEmployment": {
+  "id": "permanent",
+  "label": "Full-time"
+ },
+ "language": {
+  "code": "pt-BR",
+  "label": "Portuguese (Brazil)",
+  "labelNative": "português (Brasil)"
+ }
+}

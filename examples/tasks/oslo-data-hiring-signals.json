@@ -1,0 +1,19 @@
+{
+  "title": "Hiring signals: who hires data and AI people in Oslo",
+  "description": "Lead list for data and AI consultancies and recruiters: Oslo openings for data, analytics and machine-learning roles posted in the last 30 days at Cognite (Greenhouse), Sanity (Ashby), Schibsted, Vipps, Computas and Fjordkraft (Teamtailor). Descriptions are skipped to keep the run fast.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "greenhouse", "slug": "cognite" },
+      { "ats": "ashby", "slug": "sanity" },
+      { "ats": "teamtailor", "slug": "schibsted" },
+      { "ats": "teamtailor", "slug": "vipps" },
+      { "ats": "teamtailor", "slug": "computas" },
+      { "ats": "teamtailor", "slug": "fjordkraft" }
+    ],
+    "titleKeywords": ["data", "analytics", "machine learning", "AI"],
+    "locations": ["Oslo"],
+    "postedWithinDays": 30,
+    "descriptionFormat": "none"
+  }
+}

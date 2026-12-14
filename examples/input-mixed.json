@@ -1,0 +1,20 @@
+{
+  "startUrls": [
+    { "url": "https://boards.greenhouse.io/figma" },
+    { "url": "https://job-boards.eu.greenhouse.io/jetbrains" },
+    { "url": "https://jobs.lever.co/spotify" },
+    { "url": "https://jobs.lever.co/outreach" },
+    { "url": "https://linear.app/careers" },
+    { "url": "https://careers.smartrecruiters.com/BoschGroup" },
+    { "url": "https://o2h.recruitee.com" },
+    { "url": "https://junglueck.jobs.personio.de" },
+    { "url": "https://tibber.com" },
+    { "url": "https://kongsberg.easycruit.com" }
+  ],
+  "companies": [
+    { "ats": "workable", "slug": "careers", "name": "Workable" },
+    { "ats": "ashby", "slug": "ramp" }
+  ],
+  "descriptionFormat": "text",
+  "maxJobsPerCompany": 50
+}

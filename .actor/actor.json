@@ -1,0 +1,20 @@
+{
+    "actorSpecification": 1,
+    "name": "career-site-jobs",
+    "title": "Career Site Job Scraper: Workday, Greenhouse, Lever & more",
+    "description": "Collect job postings from company career sites on 19 applicant tracking systems: Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Teamtailor, Workable, Personio, BambooHR and more, plus the Nordic Jobylon, Varbi, ReachMee and EasyCruit. Clean normalized data, salaries, new-job monitoring.",
+    "version": "1.2",
+    "buildTag": "latest",
+    "minMemoryMbytes": 256,
+    "maxMemoryMbytes": 4096,
+    "defaultMemoryMbytes": 512,
+    "dockerfile": "../Dockerfile",
+    "dockerContextDir": "../",
+    "readme": "../README.md",
+    "changelog": "../CHANGELOG.md",
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    }
+}

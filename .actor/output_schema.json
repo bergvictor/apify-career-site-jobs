@@ -1,0 +1,19 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Career Site Job Scraper output",
+    "description": "Normalized job postings in the default dataset, plus a run summary (companies, jobs, errors) in the default key-value store.",
+    "properties": {
+        "jobs": {
+            "type": "string",
+            "title": "Jobs",
+            "description": "One item per job posting with the normalized fields (company, title, locations, country, workplace type, employment type, seniority, dates, URLs, salary, description).",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        },
+        "summary": {
+            "type": "string",
+            "title": "Run summary",
+            "description": "OUTPUT record: companies processed, jobs found / matched / saved per company, errors per company and inputs that could not be resolved.",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+        }
+    }
+}

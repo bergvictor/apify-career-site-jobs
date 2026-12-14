@@ -1,0 +1,19 @@
+{
+  "title": "Data engineering jobs in Norway (Teamtailor)",
+  "description": "Data, analytics and platform engineering openings in Norway at companies that hire through Teamtailor: Schibsted, Vipps, Computas, Fjordkraft, Nofence, Spond and Aize. Replace the boards with your own list.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "teamtailor", "slug": "schibsted" },
+      { "ats": "teamtailor", "slug": "vipps" },
+      { "ats": "teamtailor", "slug": "computas" },
+      { "ats": "teamtailor", "slug": "fjordkraft" },
+      { "ats": "teamtailor", "slug": "nofence" },
+      { "ats": "teamtailor", "slug": "spond" },
+      { "ats": "teamtailor", "slug": "aize" }
+    ],
+    "titleKeywords": ["data", "analytics", "machine learning", "platform engineer", "BI"],
+    "locations": ["Norway"],
+    "descriptionFormat": "text"
+  }
+}

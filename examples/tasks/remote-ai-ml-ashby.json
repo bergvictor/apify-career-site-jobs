@@ -1,0 +1,19 @@
+{
+  "title": "Remote AI and machine-learning roles (Ashby)",
+  "description": "Fully remote AI, ML and LLM roles at AI companies that hire through Ashby: Cohere, ElevenLabs, LangChain, Synthesia, Supabase, Perplexity and Replit.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "ashby", "slug": "cohere" },
+      { "ats": "ashby", "slug": "elevenlabs" },
+      { "ats": "ashby", "slug": "langchain" },
+      { "ats": "ashby", "slug": "synthesia" },
+      { "ats": "ashby", "slug": "supabase" },
+      { "ats": "ashby", "slug": "perplexity" },
+      { "ats": "ashby", "slug": "replit" }
+    ],
+    "titleKeywords": ["AI", "ML", "machine learning", "LLM", "applied scientist", "research engineer"],
+    "remoteOnly": true,
+    "descriptionFormat": "text"
+  }
+}

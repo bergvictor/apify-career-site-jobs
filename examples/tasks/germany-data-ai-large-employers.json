@@ -1,0 +1,18 @@
+{
+  "title": "Data and AI jobs in Germany at large employers",
+  "description": "Data engineering, analytics and AI roles in Germany from Bosch (SmartRecruiters), Celonis, N26 and HelloFresh (Greenhouse) and NVIDIA (Workday), newest 50 per company.",
+  "input": {
+    "startUrls": [],
+    "companies": [
+      { "ats": "smartrecruiters", "slug": "BoschGroup" },
+      { "ats": "greenhouse", "slug": "celonis" },
+      { "ats": "greenhouse", "slug": "n26" },
+      { "ats": "greenhouse", "slug": "hellofresh" },
+      { "ats": "workday", "slug": "nvidia.wd5/nvidiaexternalcareersite", "name": "NVIDIA" }
+    ],
+    "titleKeywords": ["data", "analytics", "machine learning", "AI"],
+    "locations": ["Germany"],
+    "maxJobsPerCompany": 50,
+    "descriptionFormat": "text"
+  }
+}
