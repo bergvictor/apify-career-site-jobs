@@ -1,6 +1,6 @@
 {
     "title": "Career Site Job Scraper",
-    "description": "Add job-board URLs, company career pages or ATS + board names. The Actor reads each company's postings from the ATS's public job board (JSON API, RSS/XML feed or career page) and returns one clean, normalized record per job.",
+    "description": "Add job-board URLs, company career pages, or ATS + board names ($2/1k jobs after filters; click Start to test 4 live ATS boards in ~5s). Try our free zero-signup checker first at https://vimplement-tools.pages.dev/ats-job-checker/.",
     "type": "object",
     "schemaVersion": 1,
     "properties": {
