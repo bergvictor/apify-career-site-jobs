@@ -13,13 +13,15 @@
 claude mcp add --transport http vimplement-jobs "https://mcp.apify.com/?actors=vimplement/career-site-jobs" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
 ```
 
+Prefer a self-hosted local server for Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee? Use the [Standalone MIT ATS Jobs MCP Server](https://github.com/bergvictor/ats-jobs-mcp-server).
+
 | Solution | Cost Model | Proxies / Browser | Built-in Dedup Alerts |
 |---|---|---|---|
 | **vimplement/career-site-jobs** | **`$2 / 1,000 jobs`** (`$5/mo` free tier, `$0` idle, filtered jobs free) | Zero proxies, plain HTTP (`<5s` demo) | Yes (`onlyNewJobs` + `monitoringId`) |
 | **Clay / Apollo** | `$59–$800 / mo` fixed seats & credit lock-in | Proprietary / limited ATS coverage | Paid plan tiers |
 | **Headless job scrapers** | `$20–$50 / 1,000` + residential proxy burn | Fragile DOM + anti-bot blocks | DIY database required |
 
-**Want daily hiring signals wired into Slack, HubSpot, Clay, or n8n?** Grab [22 free MIT n8n workflows](https://vimplement-tools.pages.dev/n8n-templates/) or [book a fixed `$299` 48-hour Done-For-You setup](https://vimplement-tools.pages.dev/dfy-setup/) (`$0` monthly retainer).
+**Want daily hiring signals wired into Slack, HubSpot, Clay, or n8n?** Start with [22 free MIT n8n workflows](https://vimplement-tools.pages.dev/n8n-templates/), or request an optional [`$299` 48-hour async Done-For-You hiring-signals pipeline setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) (`$0` monthly retainer, no calls required).
 
 **19 ATS:** Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Workable, Personio, BambooHR, Breezy HR, Pinpoint, Rippling, JazzHR, Gem, and the Nordic Teamtailor, EasyCruit, Jobylon, Varbi and ReachMee.
 
@@ -242,6 +244,8 @@ claude mcp add --transport http vimplement-jobs "https://mcp.apify.com/?actors=v
 
 **n8n / Make / Clay Synchronous API:** `POST https://api.apify.com/v2/acts/vimplement~career-site-jobs/run-sync-get-dataset-items` with header `Authorization: Bearer YOUR_APIFY_TOKEN`.
 
+**Self-hosted Standalone MIT MCP Server:** [github.com/bergvictor/ats-jobs-mcp-server](https://github.com/bergvictor/ats-jobs-mcp-server) — run a local MIT-licensed MCP server directly against public Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee job boards.
+
 Sign in with OAuth when the client asks, or send your Apify API token as a bearer token. The Actor then shows up as the tool `vimplement--career-site-jobs`; the agent passes the same input as above and reads the jobs from the run's dataset. Ask for example: *"List remote machine-learning roles at Cohere and ElevenLabs posted in the last week, with salary where published."* Agents that use the server's default tools can also find the Actor through Store search without pinning it.
 
 ## FAQ
@@ -287,12 +291,13 @@ Found a board that does not work, or need another ATS? Open an issue on the Acto
 Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 
 - **Free Live ATS Job Board Checker (no signup):** [vimplement-tools.pages.dev/ats-job-checker/](https://vimplement-tools.pages.dev/ats-job-checker/) — test Greenhouse, Lever, Ashby & SmartRecruiters boards in your browser.
+- **Standalone MIT MCP Server:** [github.com/bergvictor/ats-jobs-mcp-server](https://github.com/bergvictor/ats-jobs-mcp-server) — open-source MIT MCP server for querying Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee boards locally.
 - **Commercial Pricing Comparison:** [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) — compare `$2–$5/1k` PPE vs Clay, Apollo, Firecrawl & Unstructured.io.
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
 - **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser checkers for ATS Jobs, LLM Markdown, AI Search GEO, Podcast RSS, Email MX/SPF/DMARC, Shopify, Brreg, SEC Form 8-K/13F/4/D, SAM.gov, USASpending, EU TED & more.
-- **Done-For-You 48h Pipeline Setup (`$299` flat):** [Book a custom Slack / HubSpot / Clay / n8n setup](https://vimplement-tools.pages.dev/dfy-setup/) — live in 48 hours, fixed price, no retainers.
+- **Optional Done-For-You 48h Async Hiring-Signals Setup (`$299` flat):** [Request an async Slack / HubSpot / Clay / n8n hiring-signals pipeline](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ## More Fast Zero-Proxy APIs by vimplement (22 Total)
 - [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich hiring companies with emails, phones, ad pixels & tech stack (`$5/1k`).
