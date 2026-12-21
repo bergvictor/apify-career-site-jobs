@@ -11,6 +11,7 @@
       { "ats": "varbi", "slug": "hhs" }
     ],
     "titleKeywords": ["postdoc", "postdoktor", "doktorand", "PhD", "doctoral", "researcher", "forskare", "research engineer", "forskningsingenjör"],
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }

@@ -14,6 +14,7 @@
     ],
     "titleKeywords": ["data", "analytics", "machine learning", "platform engineer", "BI"],
     "locations": ["Norway"],
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }

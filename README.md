@@ -5,7 +5,7 @@
 
 **Every open job from company career sites, as clean data, for `$2` per 1,000 jobs.** Paste a job-board link or simply a company's careers page. The Actor reads the jobs from the company's applicant tracking system (ATS) and returns one normalized record per job: title, company, department, location with ISO country, remote / hybrid / on-site, employment type, seniority, dates, salary where published, and the full description.
 
-> **Try it free in your browser (zero signup):** [ATS Career-Page Job Board Checker](https://vimplement-tools.pages.dev/ats-job-checker/) — inspect live Greenhouse, Lever, Ashby & SmartRecruiters boards instantly. Comparing SaaS stacks? See the [B2B Lead Enrichment & RAG API Suite ($2–$5/1k vs Clay & Apollo)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/).
+> **Try it free in your browser (zero signup):** [ATS Career-Page Job Board Checker](https://vimplement-tools.pages.dev/ats-job-checker/) — inspect live Greenhouse, Lever, Ashby & SmartRecruiters boards instantly. Building a custom Python scraper? Read the [ATS Job Board Scraper Python Guide (Greenhouse, Lever & Ashby APIs)](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) or compare stacks in the [B2B Lead Enrichment & RAG API Suite ($2–$5/1k vs Clay & Apollo)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/).
 
 ### Quickstart: Connect to Claude Code / Cursor (MCP) in 10 Seconds
 
@@ -291,6 +291,7 @@ Found a board that does not work, or need another ATS? Open an issue on the Acto
 Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
 
 - **Free Live ATS Job Board Checker (no signup):** [vimplement-tools.pages.dev/ats-job-checker/](https://vimplement-tools.pages.dev/ats-job-checker/) — test Greenhouse, Lever, Ashby & SmartRecruiters boards in your browser.
+- **Python Technical Guide:** [ATS Job Board Scraper Guide (Greenhouse, Lever & Ashby JSON APIs)](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) — direct endpoint comparison, pagination & normalization patterns in Python.
 - **Standalone MIT MCP Server:** [github.com/bergvictor/ats-jobs-mcp-server](https://github.com/bergvictor/ats-jobs-mcp-server) — open-source MIT MCP server for querying Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee boards locally.
 - **Commercial Pricing Comparison:** [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) — compare `$2–$5/1k` PPE vs Clay, Apollo, Firecrawl & Unstructured.io.
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.

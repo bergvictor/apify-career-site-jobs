@@ -48,6 +48,7 @@
       "systemförvaltare",
       "informationssäkerhet"
     ],
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }

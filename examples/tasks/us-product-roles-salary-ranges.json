@@ -12,6 +12,7 @@
     ],
     "titleKeywords": ["product manager", "product designer", "product lead"],
     "locations": ["United States"],
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }

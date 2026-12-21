@@ -12,6 +12,7 @@
     "titleKeywords": ["software", "data", "machine learning", "ML", "backend", "frontend", "android", "iOS", "platform engineer"],
     "excludeTitleKeywords": ["sourcing", "talent", "recruit"],
     "locations": ["United States"],
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }

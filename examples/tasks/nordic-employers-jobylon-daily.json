@@ -12,6 +12,7 @@
     ],
     "onlyNewJobs": true,
     "monitoringId": "nordic-jobylon-daily",
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }

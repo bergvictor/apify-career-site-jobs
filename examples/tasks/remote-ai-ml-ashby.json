@@ -14,6 +14,7 @@
     ],
     "titleKeywords": ["AI", "ML", "machine learning", "LLM", "applied scientist", "research engineer"],
     "remoteOnly": true,
+    "maxJobsPerCompany": 5,
     "descriptionFormat": "text"
   }
 }
