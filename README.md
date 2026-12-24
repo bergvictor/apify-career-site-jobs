@@ -3,25 +3,33 @@
 [![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/L7b25dU_qEM/maxresdefault.jpg)](https://youtu.be/L7b25dU_qEM)
 > **Watch the live walkthrough:** [Scrape 19 ATS Job Boards Automatically (Workday, Greenhouse, Ashby | $2/1k n8n + MCP Demo)](https://youtu.be/L7b25dU_qEM)
 
-**Every open job from company career sites, as clean data, for `$2` per 1,000 jobs.** Paste a job-board link or simply a company's careers page. The Actor reads the jobs from the company's applicant tracking system (ATS) and returns one normalized record per job: title, company, department, location with ISO country, remote / hybrid / on-site, employment type, seniority, dates, salary where published, and the full description.
+**Every open job from company career sites, as clean data, for `$2.00` per 1,000 jobs on Free (down to `$1.40` per 1,000 on Gold — up to 30% off).** Paste a job-board link or simply a company's careers page. The Actor reads the jobs from the company's applicant tracking system (ATS) and returns one normalized record per job: title, company, department, location with ISO country, remote / hybrid / on-site, employment type, seniority, dates, salary where published, and the full description.
 
-> **Try it free in your browser (zero signup):** [ATS Career-Page Job Board Checker](https://vimplement-tools.pages.dev/ats-job-checker/) — inspect live Greenhouse, Lever, Ashby & SmartRecruiters boards instantly. Building a custom Python scraper? Read the [ATS Job Board Scraper Python Guide (Greenhouse, Lever & Ashby APIs)](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) or compare stacks in the [B2B Lead Enrichment & RAG API Suite ($2–$5/1k vs Clay & Apollo)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/).
+> **Try it free in your browser (zero signup):** [ATS Career-Page Job Board Checker](https://vimplement-tools.pages.dev/ats-job-checker/) — inspect live Greenhouse, Lever, Ashby & SmartRecruiters boards instantly. Building a custom Python scraper? Read the [ATS Job Board Scraper Python Guide (Greenhouse, Lever & Ashby APIs)](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) or compare stacks in the [B2B Lead Enrichment & RAG API Suite ($1–$4/1k vs Clay & Apollo)](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/).
 
 ### Quickstart: Connect to Claude Code / Cursor (MCP) in 10 Seconds
 
 ```bash
+# Apify MCP (all 19 ATS + scheduled monitoring):
 claude mcp add --transport http vimplement-jobs "https://mcp.apify.com/?actors=vimplement/career-site-jobs" --header "Authorization: Bearer YOUR_APIFY_TOKEN"
+
+# Zero-Auth Remote MCP (15 live tools incl. ats_career_jobs, 0 API keys):
+claude mcp add --transport http vimplement-remote "https://vimplement-tools.pages.dev/api/mcp"
 ```
 
 Prefer a self-hosted local server for Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee? Use the [Standalone MIT ATS Jobs MCP Server](https://github.com/bergvictor/ats-jobs-mcp-server).
 
 | Solution | Cost Model | Proxies / Browser | Built-in Dedup Alerts |
 |---|---|---|---|
-| **vimplement/career-site-jobs** | **`$2 / 1,000 jobs`** (`$5/mo` free tier, `$0` idle, filtered jobs free) | Zero proxies, plain HTTP (`<5s` demo) | Yes (`onlyNewJobs` + `monitoringId`) |
+| **vimplement/career-site-jobs** | **`$2.00 / 1,000 jobs`** Free (**`$1.40/1k`** Gold — up to 30% off; `$0.00005` start, `$5/mo` free tier, filtered jobs free) | Zero proxies, plain HTTP (`<5s` demo) | Yes (`onlyNewJobs` + `monitoringId`) |
 | **Clay / Apollo** | `$59–$800 / mo` fixed seats & credit lock-in | Proprietary / limited ATS coverage | Paid plan tiers |
 | **Headless job scrapers** | `$20–$50 / 1,000` + residential proxy burn | Fragile DOM + anti-bot blocks | DIY database required |
 
-**Want daily hiring signals wired into Slack, HubSpot, Clay, or n8n?** Start with [22 free MIT n8n workflows](https://vimplement-tools.pages.dev/n8n-templates/), or request an optional [`$299` 48-hour async Done-For-You hiring-signals pipeline setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) (`$0` monthly retainer, no calls required).
+### Zero-Auth Remote MCP, x402 Pay-Per-Call & Done-For-You Automation
+
+- **Zero-Auth Remote MCP (`15` live tools, `0` API keys):** Connect Claude Code, Cursor, or any MCP agent directly to [`https://vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) (includes live `ats_career_jobs` preview + 14 SEC, FDA, CISA, SAM.gov, EU TED & Brreg tools) — or grab 1-click configs at [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/).
+- **`x402` Base Mainnet USDC Pay-Per-Call (`$0.005–$0.01`, zero signup):** Call live ATS jobs directly at [`/api/x402/jobs`](https://vimplement-tools.pages.dev/api/x402/jobs) (`$0.005/call` for up to 100 jobs, zero API keys) or inspect all 15 endpoints at [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) and [OpenAPI 3.0.3 spec (`/api/x402/openapi.json`)](https://vimplement-tools.pages.dev/api/x402/openapi.json).
+- **Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`):** Ship daily hiring-signal alerts, missed-call CRM capture, invoice/EHF nudges, or tender routers in 48 hours to 4 days with full ownership and `$0` retainer at [vimplement-tools.pages.dev/automation-packages/](https://vimplement-tools.pages.dev/automation-packages/) — or start with [22 free MIT n8n workflows](https://vimplement-tools.pages.dev/n8n-templates/) / the lightweight [`$299` async single-Actor hiring-signals setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b).
 
 **19 ATS:** Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee, Workable, Personio, BambooHR, Breezy HR, Pinpoint, Rippling, JazzHR, Gem, and the Nordic Teamtailor, EasyCruit, Jobylon, Varbi and ReachMee.
 
@@ -202,14 +210,20 @@ Two dataset views are included: **Overview** and **Details & salary**. A run sum
 
 ## Pricing
 
-**Pay per event: $2.00 per 1,000 jobs** ($0.002 per job saved to the dataset).
+**Pay per event:** **`$2.00` per 1,000 jobs** on Free (`$0.002/job`), with automatic Apify plan discounts up to **30% off** (down to **`$1.40` per 1,000 jobs** on Gold), plus `$0.00005` Actor start (`apify-actor-start`, per GB memory, min 1 event).
+
+| Apify Plan Tier | Per Job (`job`, primary) | Per 1,000 Jobs | Volume Discount |
+|---|---|---|---|
+| **FREE** | `$0.002` | **`$2.00`** | Standard |
+| **BRONZE** | `$0.0018` | **`$1.80`** | 10% off |
+| **SILVER** | `$0.0016` | **`$1.60`** | 20% off |
+| **GOLD / PLATINUM / DIAMOND** | `$0.0014` | **`$1.40`** | **30% off** |
 
 - You pay only for jobs that pass your filters, because filtering happens before saving.
 - With *Only new jobs*, jobs you already received are not saved again and not charged.
 - Set a **maximum cost per run** when starting the Actor: it stops cleanly at the limit, and with monitoring on, jobs that did not fit are delivered in the next run.
-- Apify adds its standard tiny *Actor start* event per run (by default $0.00005).
 
-Examples: 100 companies with ~30 open jobs each ≈ 3,000 jobs ≈ **$6**. Monitoring 200 companies daily with ~50 new jobs a day ≈ **$0.10 per day**.
+Examples: 100 companies with ~30 open jobs each ≈ 3,000 jobs ≈ **`$6.00`** on Free (or **`$4.20`** on Gold). Monitoring 200 companies daily with ~50 new jobs a day ≈ **`$0.10` per day** on Free (**`$0.07`/day** on Gold).
 
 ## Monitoring new jobs (scheduled runs)
 
@@ -286,23 +300,24 @@ This Actor reads **publicly available job postings** from the public job-board e
 
 Found a board that does not work, or need another ATS? Open an issue on the Actor's **Issues** tab with the URL. Fixes and new ATS are prioritized from user requests.
 
-## Official Global MCP Registry & Interactive Setup Hubs
+## Official Global MCP Registry, Remote MCP, x402 & Automation Hubs
 
-Connect this Actor alongside all **22 Zero-Proxy Apify APIs** in seconds:
+Connect this Actor alongside our **Zero-Auth Remote MCP (`15` live tools)**, **`x402` Base USDC agent APIs**, and **22 Zero-Proxy Apify APIs**:
 
+- **Zero-Auth Remote MCP (`15` live tools, `0` API keys):** [`https://vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) (includes live `ats_career_jobs` tool) & [Interactive MCP Config Generator](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
+- **`x402` Base Mainnet USDC Pay-Per-Call (`$0.005–$0.01`, zero signup):** [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) & [OpenAPI 3.0.3 Spec (`/api/x402/openapi.json`)](https://vimplement-tools.pages.dev/api/x402/openapi.json) — pay `$0.005/call` directly at [`/api/x402/jobs`](https://vimplement-tools.pages.dev/api/x402/jobs) for up to 100 live ATS jobs with zero signup.
+- **Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`):** [vimplement-tools.pages.dev/automation-packages/](https://vimplement-tools.pages.dev/automation-packages/) — fixed-price builds delivered in 48 hours to 4 days with full ownership (`$0` retainer), plus optional [`$299` async single-Actor hiring-signals setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b).
 - **Free Live ATS Job Board Checker (no signup):** [vimplement-tools.pages.dev/ats-job-checker/](https://vimplement-tools.pages.dev/ats-job-checker/) — test Greenhouse, Lever, Ashby & SmartRecruiters boards in your browser.
 - **Python Technical Guide:** [ATS Job Board Scraper Guide (Greenhouse, Lever & Ashby JSON APIs)](https://vimplement-tools.pages.dev/guides/ats-job-board-scraper-greenhouse-lever-ashby-python/) — direct endpoint comparison, pagination & normalization patterns in Python.
 - **Standalone MIT MCP Server:** [github.com/bergvictor/ats-jobs-mcp-server](https://github.com/bergvictor/ats-jobs-mcp-server) — open-source MIT MCP server for querying Greenhouse, Lever, Ashby, SmartRecruiters, and Recruitee boards locally.
-- **Commercial Pricing Comparison:** [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) — compare `$2–$5/1k` PPE vs Clay, Apollo, Firecrawl & Unstructured.io.
+- **Commercial Pricing Comparison:** [B2B Lead Enrichment & RAG API Suite](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/) — compare `$1–$4/1k` PPE vs Clay, Apollo, Firecrawl & Unstructured.io.
 - **Official Global MCP Registry:** [`io.github.bergvictor/vimplement-mcp-toolkit`](https://registry.modelcontextprotocol.io/v0/servers?search=vimplement) — live listing in the official Model Context Protocol Registry.
-- **Interactive MCP Config Generator:** [vimplement-tools.pages.dev/mcp-server/](https://vimplement-tools.pages.dev/mcp-server/) — 1-click copy configs for Claude Desktop, Cursor, VS Code, Windsurf, and n8n.
 - **22 Free Importable n8n Workflows:** [vimplement-tools.pages.dev/n8n-templates/](https://vimplement-tools.pages.dev/n8n-templates/) — 1-click copy or download ready-to-import JSON templates (also on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)).
 - **22 Free Live Browser Tools:** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — zero-signup browser checkers for ATS Jobs, LLM Markdown, AI Search GEO, Podcast RSS, Email MX/SPF/DMARC, Shopify, Brreg, SEC Form 8-K/13F/4/D, SAM.gov, USASpending, EU TED & more.
-- **Optional Done-For-You 48h Async Hiring-Signals Setup (`$299` flat):** [Request an async Slack / HubSpot / Clay / n8n hiring-signals pipeline](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b) — delivered async in 48 hours, fixed price, no calls or retainers.
 
 ## More Fast Zero-Proxy APIs by vimplement (22 Total)
-- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich hiring companies with emails, phones, ad pixels & tech stack (`$5/1k`).
-- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify recruiter/founder emails before outreach (`$3/1k`).
-- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
-- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
+- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — Enrich hiring companies with emails, phones, ad pixels & tech stack (`$2/1k` Free, `$1.20/1k` Gold).
+- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify recruiter/founder emails before outreach (`$1.50/1k` Free, `$0.90/1k` Gold).
+- [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$2/1k` Free, `$1.20/1k` Gold).
+- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$2/1k` Free, `$1.20/1k` Gold).
 - [Browse all 22 Zero-Proxy Apify APIs](https://apify.com/vimplement) — ATS jobs, PDF/OCR Markdown, SEC Form 13F/4/D, USASpending, SAM.gov, Federal Register, OpenFDA, EU TED, ClinicalTrials & more.
